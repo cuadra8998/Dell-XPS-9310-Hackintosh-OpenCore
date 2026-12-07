@@ -12,7 +12,7 @@
 | Lan              | None                       |
 | Audio            | Realtek ALC289 SOUNDWIRE MIC INTEL SSO                     |
 | Ram              | 16 GB 3733 MHz LPDDR4X                |
-| Wifi + Bluetooth | Killer QCA6930  Wi-Fi 6 Card           |
+| Wifi + Bluetooth | Killer QCA6930  Wi-Fi 6 Card  (EXPERIMENTAL DRIVER)         |
 | NVMe             | SCY SMM7BIG25600D 256GB M.2 NVMe (the original SK Hynix NVME does not boot in MacOS)     |
 | SmBios           | MacBookPro16,2                   |
 | BootLoader       | OpenCore 1.0.9                     |
