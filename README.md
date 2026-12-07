@@ -19,8 +19,6 @@
 | macOS            | Tahoe 26.7.1                      |
 
 
-![screenshot](./Screenshot%202022-03-11%20at%2012.55.17.png)
-
 ### What works and What doesn't or WIP:
 
 - [ ] Intel Iris XE iGPU HDMI Output (Not supported at the moment)
@@ -50,7 +48,7 @@
 - [x] Recovery (macOS) boot from OpenCore
 - [x] Windows 11 boot from OpenCore (not tested but should work)
 
-<img width="1584" height="1000" alt="Screenshot 2026-12-06 at 6 32 42 PM" src="https://github.com/user-attachments/assets/b9691482-cf0a-40c2-9b43-59d0ff92e079" />
+<img width="1600" height="1000" alt="Screenshot 2026-12-06 at 6 33 45 PM" src="https://github.com/user-attachments/assets/34783fb3-8a5a-4483-80db-a295565b0de6" />
 
 
 ### Special Config:
