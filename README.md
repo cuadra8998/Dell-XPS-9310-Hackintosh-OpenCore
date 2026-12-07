@@ -94,4 +94,3 @@ This should be done in macOS or linux.
 - [Apple](https://apple.com) for macOS.
 - [Acidanthera](https://github.com/acidanthera) for OpenCore.
 - [Dortania](https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/icelake.html) For great and detailed guides.
-- [Lorys89](https://github.com/Lorys89) For making most of the EFI and configs, and most of the layout of this repo.
