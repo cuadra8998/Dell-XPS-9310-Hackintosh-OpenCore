@@ -1,6 +1,6 @@
 # Dell XPS 9300 (Ice Lake) Hackintosh
 
-![description](./dell-xps13-2020.jpeg)
+<img width="984" height="460" alt="Untitled8127" src="https://github.com/user-attachments/assets/e68bfd71-5cec-48a6-a6bb-307f174f29ec" />
 
 ### Computer Specs:
 
