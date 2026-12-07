@@ -90,15 +90,7 @@ Make sure to generate the strings to the MacBookPro16,2 model.
 
 This should be done in macOS or linux.
 
-## CFG UNLOCK GUIDE
-[CFG UNLOCK](CFG%20LOCK.zip)
-
-1. Copy contents of ZIP above to Downloads folder (~/Downloads/HERE).
-2. Run cfglock.sh as sudo.
-3. Make sure the values are correct.
-4. Edit the script, uncomment putvar and run as sudo again.
-
-
+### CREDITS
 - [Apple](https://apple.com) for macOS.
 - [Acidanthera](https://github.com/acidanthera) for OpenCore.
 - [Dortania](https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/icelake.html) For great and detailed guides.
