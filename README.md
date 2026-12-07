@@ -1,3 +1,4 @@
+
 # Dell XPS 9310 (Tiger Lake) Hackintosh
 
 <img width="984" height="460" alt="Untitled8127" src="https://github.com/user-attachments/assets/e68bfd71-5cec-48a6-a6bb-307f174f29ec" />
@@ -48,6 +49,8 @@
 - [x] NVRAM (Native)
 - [x] Recovery (macOS) boot from OpenCore
 - [x] Windows 11 boot from OpenCore (not tested but should work)
+
+<img width="1584" height="1000" alt="Screenshot 2026-12-06 at 6 32 42 PM" src="https://github.com/user-attachments/assets/b9691482-cf0a-40c2-9b43-59d0ff92e079" />
 
 
 ### Special Config:
