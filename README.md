@@ -1,4 +1,4 @@
-# Dell XPS 9300 (Ice Lake) Hackintosh
+# Dell XPS 9310 (Tiger Lake) Hackintosh
 
 <img width="984" height="460" alt="Untitled8127" src="https://github.com/user-attachments/assets/e68bfd71-5cec-48a6-a6bb-307f174f29ec" />
 
@@ -6,16 +6,16 @@
 
 | Component        | Name                              |
 | ---------------- | ---------------------------------- |
-| CPU              | Intel i7 1065G7    |
-| iGPU             | Intel® Iris Plus Graphics 1536 MB         |
-| Lan              | Unknown                       |
-| Audio            | Unknown                     |
+| CPU              | Intel i7 1185G7    |
+| iGPU             | Intel® Iris Xe Graphics 1536 MB         |
+| Lan              | None                       |
+| Audio            | Realtek ALC289 SOUNDWIRE MIC INTEL SSO                     |
 | Ram              | 16 GB 3733 MHz LPDDR4X                |
-| Wifi + Bluetooth | Unknown             |
-| NVMe             | Kingston NV1 500GB M.2 NVMe (the original SK Hynix NVME does not boot in MacOS)     |
-| SmBios           | MacBookPro 13                    |
-| BootLoader       | OpenCore 0.7.9                     |
-| macOS            | Monterey 12.2.1                      |
+| Wifi + Bluetooth | Killer QCA6930  Wi-Fi 6 Card           |
+| NVMe             | SCY SMM7BIG25600D 256GB M.2 NVMe (the original SK Hynix NVME does not boot in MacOS)     |
+| SmBios           | MacBookPro16,2                   |
+| BootLoader       | OpenCore 1.0.9                     |
+| macOS            | Tahoe 26.7.1                      |
 
 
 ![screenshot](./Screenshot%202022-03-11%20at%2012.55.17.png)
