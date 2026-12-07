@@ -51,11 +51,6 @@
 <img width="1600" height="1000" alt="Screenshot 2026-12-06 at 6 33 45 PM" src="https://github.com/user-attachments/assets/34783fb3-8a5a-4483-80db-a295565b0de6" />
 
 
-### Special Config:
-
-- USB port mapping performed
-- SSDT-Hack Essential patch
-
 
 ### MacOS bootable USB creation:
 - Read the Dortania guide for creating your USB from Windows or macOS
