@@ -7,7 +7,7 @@
 
 | Component        | Name                              |
 | ---------------- | ---------------------------------- |
-| CPU              | Intel i7 1185G7    |
+| CPU              | Intel Core i7 1185G7 3.00GHz   |
 | iGPU             | Intel® Iris Xe Graphics 1536 MB         |
 | Lan              | None                       |
 | Audio            | Realtek ALC289 SOUNDWIRE MIC INTEL SSO                     |
