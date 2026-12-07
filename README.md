@@ -72,7 +72,7 @@
 * Power On Lid Open
 * Enable UEFI Network Stack
 * Sign Of Life : Early Logo Display / Early keyboard backlight
-* cfg lock and DVMT: DO AT YOUR OWN RISK!!! It may brick your laptop. But this is the most important step for power management. Without it, the laptop might idle at 70-100 degrees celsius.
+* CFG-Lock and DVMT: DO AT YOUR OWN RISK!!! Unlocks Power Management Handling for macOS and Improves Thermals.
 
 
 ## (IMPORTANT) Fixing iMessage and other services with OpenCore
