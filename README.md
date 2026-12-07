@@ -38,7 +38,7 @@
 - [x] F6 & F7 Brightness Key
 - [x] F10 Print Screen Key
 - [x] F1 & F2 & F3 Sound Key
-- [-] Wi-Fi and Bluetooth
+- [ ] Wi-Fi and Bluetooth (Currently running on a Experimental Driver I made, will improve over time)
 - [x] SSD NVME PciE Gen3x4
 - [x] Micro SD Cardreader (Internal)
 - [x] WebCam (Internal)
