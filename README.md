@@ -22,25 +22,24 @@
 
 ### What works and What doesn't or WIP:
 
-- [ ] Intel Iris Plus iGPU HDMI Output (Not supported at the moment)
-- [ ] Intel Iris Plus iGPU Type-C to HDMI Output (Not supported at the moment)
-- [x] Intel Iris Plus iGPU - H264 & HEVC
-- [x] Internal Speakers
-- [x] Internal microphone
+- [ ] Intel Iris XE iGPU HDMI Output (Not supported at the moment)
+- [ ] Intel Iris XE iGPU Type-C to HDMI Output (Not supported at the moment)
+- [x] Intel Iris XE iGPU - H264 & HEVC
+- [x] Internal Speakers through ID 99
+- [x] Internal microphone (through TGLDMic https://github.com/labrouss/TGLDmic)
 - [ ]  Combojack headphones
 - [ ] Combojack microphone
 - [ ] HDMI Audio Output (Not supported at the moment)
 - [ ] TYPE-C to HDMI Audio Output (Not supported at the moment)
 - [x] All USB-A 3.1 Ports (TYPE-C 3.2 Included)
-- [x] SpeedStep / Sleep / Wake
+- [ ] SpeedStep / Sleep / Wake
 - [x] HID Key PWRB & SLPB 
 - [x] I2C Touchpad with gesture
 - [x] Keyboard (PS2-Internal) with backlight
 - [x] F6 & F7 Brightness Key
 - [x] F10 Print Screen Key
 - [x] F1 & F2 & F3 Sound Key
-- [x] Wi-Fi and Bluetooth
-- [x] Realtek LAN
+- [-] Wi-Fi and Bluetooth
 - [x] SSD NVME PciE Gen3x4
 - [x] Micro SD Cardreader (Internal)
 - [x] WebCam (Internal)
